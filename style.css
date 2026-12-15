@@ -1,0 +1,48 @@
+*{box-sizing:border-box}
+body{margin:0;color:#142d44;font:17px/1.6 "Segoe UI",Arial,sans-serif;background:#f8fafc}
+a{color:#00677b;text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover,a:focus{color:#ab4a00}
+img,video{max-width:100%;height:auto;display:block}
+.cover{background:#080f1c;color:#f1f5fb}
+.project{max-width:1210px;margin:auto;padding:0 40px 42px}
+header{background:linear-gradient(90deg,#080f1c 2%,rgba(8,15,28,.78) 32%,transparent 68%),url("docs/keyart.png") no-repeat right 40%/auto 145%;display:flex;align-items:center;min-height:320px}
+.brand{max-width:518px;padding:24px 0}
+.brand h1{margin:0;width:254px}
+.brand img{margin-left:-17px}
+.intro{font-size:clamp(20px,2.1vw,26px);font-weight:500;line-height:1.28;margin:0 0 20px}
+.meta,.credits b,.cover a{color:#ffc24c}
+.meta{margin:0;font-size:15px;font-weight:600}
+.credits{border-block:1px solid #2a3c51;display:flex;gap:14px 28px;flex-wrap:wrap;padding:16px 0;font-size:15px}
+.spread{display:grid;grid-template-columns:1fr 1.18fr;gap:6%;padding-top:30px}
+ol{list-style:none;padding:0;margin:0;counter-reset:docs}
+li{counter-increment:docs;position:relative;padding:14px 0 14px 40px;border-bottom:1px solid #253548;font-weight:600}
+li:first-child{padding-top:0}
+li::before{content:counter(docs,decimal-leading-zero);position:absolute;left:0;color:#93acbf;font:14px/27px monospace}
+li p,small,#trailer a{color:#b6c8d9;font-size:15px;font-weight:400;line-height:1.45}
+li p{margin:4px 0 0}
+li p a{color:#c7d9ee!important}
+small{display:inline-block;margin-left:12px}
+#trailer{scroll-margin:20px}
+video{width:100%;aspect-ratio:16/9;background:#000;margin-bottom:8px}
+.gdd{max-width:870px;margin:0 auto;padding:32px 32px 84px}
+.gdd img{margin:18px auto 0;width:100%;height:auto}
+h1,h2,h3{line-height:1.2}
+.gdd h2{border-top:1px solid #bbcdd7;padding-top:24px;margin-top:45px}
+.gdd h3{margin-top:30px;color:#04556a}
+.gdd p{margin:.65em 0}
+.gdd .links,.caption{font-size:15px;color:#445d70}
+.links a{display:inline-block}
+.scroll{overflow:auto;margin:15px 0}
+table{width:100%;font-size:15px;border-collapse:collapse;text-align:left;background:white}
+td,th{padding:9px 11px;border:1px solid #c8d6e0;vertical-align:top}
+th{background:#133450;color:white}
+.toc{position:fixed;bottom:12px;right:12px;font-size:14px;background:#133450;color:white;padding:7px 12px;border-radius:4px}
+.toc:hover,.cover a:hover{color:#ffe3a3}
+@media(max-width:820px){.project,.gdd{padding:0 20px 60px}.spread{display:block}.credits{gap:4px}.brand{max-width:80%}header{background-size:cover;background-position:center;min-height:265px}#trailer{margin-top:24px}small{display:block;margin-left:0}h1{font-size:28px}.brand h1{max-width:90%}.intro{font-size:20px}.meta{font-size:13px}}
+@media(max-width:1100px){.toc{display:none}}
+
+
+.filmnote{color:#afc2d5;font-size:14px;margin:6px 0}
+.cover a:focus-visible,.toc:focus-visible{outline:2px solid #ffc24c;outline-offset:3px}
+.gdd h2,.gdd h3{scroll-margin-top:12px}
+@media(max-width:820px){header{background-image:linear-gradient(90deg,rgba(8,15,28,.94),rgba(8,15,28,.45)),url("docs/keyart.png")}.gdd h2{font-size:23px}.gdd .links a{display:inline}.gdd{overflow-wrap:break-word}.gdd table{min-width:520px;overflow-wrap:normal}.toc{display:block;position:static;margin:0 auto 32px;width:max-content}.cover .brand{max-width:95%}}
