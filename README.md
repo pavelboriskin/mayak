@@ -1,15 +1,7 @@
 # Маяк
 
-У смотрителей один прожектор на всех, и каждую ночь им приходится выбирать между защитой маяка и спасением судов.
+Доживите до рассвета. Защищайте маяк и спасайте суда в одиночку или с друзьями.
 
-[Страница проекта](https://pavelboriskin.github.io/mayak/) · [Трейлер](https://pavelboriskin.github.io/mayak/#trailer)
+Windows · 1–4 игрока
 
-- [Концепт-документ](docs/Mayak-Concept.pdf)
-- [Питч-дек](docs/Mayak-Pitch.pdf)
-- [Геймдизайн-документ](gdd/README.md)
-- [Лабораторная работа № 8](docs/Mayak-LR8.pdf)
-
-Выход игры на itch.io запланирован на 28 декабря 2026 года.
-
-СибГУТИ, ТТМ-32  
-Дмитрий Гарагуля, Ричард Сергин, Павел Борискин
+[Страница игры](https://pavelboriskin.github.io/mayak/) · [Трейлер](https://pavelboriskin.github.io/mayak/#trailer)

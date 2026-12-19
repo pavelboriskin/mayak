@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Маяк | Страница не найдена</title>
+<style>body{background:#090f23;color:white;font:18px "Segoe UI",sans-serif;text-align:center;padding:20vh 6vw}a{color:#ffbf26}</style>
+<script>
+const path=location.pathname;
+if (/^\/mayak\/(?:gdd(?:\/index\.html|\/)?|docs\/Mayak-(?:Concept|Pitch|GDD|LR8)\.pdf)$/.test(path)) {
+  location.replace(path.replace("/mayak/","/mayak-gamedesign/")+location.search+location.hash);
+}
+</script>
+</head><body><p>Страница не найдена</p><a href="https://pavelboriskin.github.io/mayak/">К игре «Маяк»</a></body></html>
